@@ -11,9 +11,53 @@ import {
 } from "../lib/domain.mjs";
 import { fileType } from "../lib/storage.mjs";
 import { snapshot, pdf } from "../lib/publication.mjs";
+import { origin } from "../lib/request-origin.mjs";
 const templates = JSON.parse(
   await readFile(new URL("../lib/workflows.json", import.meta.url)),
 );
+test("Vercel validates the accessed domain without an APP_ORIGIN setting", () => {
+  for (const domain of [
+    "rainbow-chemicals.vercel.app",
+    "rainbow-preview.vercel.app",
+    "shipments.example.com",
+  ]) {
+    const request = new Request("http://localhost/api/ops", {
+      headers: { host: domain, origin: "https://" + domain },
+    });
+    assert.equal(origin(request, { VERCEL: "1" }), "https://" + domain);
+    assert.equal(
+      origin(request, { VERCEL: "1", APP_ORIGIN: "http://localhost:3000" }),
+      "https://" + domain,
+    );
+  }
+});
+test("Vercel denies external and missing origins and ignores forwarded host overrides", () => {
+  const host = "rainbow-chemicals.vercel.app";
+  for (const headers of [
+    {
+      host,
+      origin: "https://other.example",
+      "x-forwarded-host": "other.example",
+    },
+    { host, origin: "http://" + host, "x-forwarded-proto": "http" },
+    { host },
+    { origin: "https://" + host },
+    { host: host + ",other.example", origin: "https://" + host },
+  ]) {
+    const request = new Request("http://localhost/api/ops", { headers });
+    assert.throws(() => origin(request, { VERCEL: "1" }), { status: 403 });
+  }
+});
+test("self-hosted origin override and local fallback continue to work", () => {
+  const local = new Request("http://localhost:3000/api/ops", {
+    headers: { origin: "http://localhost:3000" },
+  });
+  assert.equal(origin(local, {}), "http://localhost:3000");
+  assert.throws(
+    () => origin(local, { APP_ORIGIN: "https://shipments.example.com" }),
+    { status: 403 },
+  );
+});
 test("workbook snapshots preserve six counts and exclude generated headers", () => {
   assert.deepEqual(
     templates.map((t) => t.steps.length),

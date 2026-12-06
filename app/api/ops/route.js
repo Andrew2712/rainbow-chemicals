@@ -25,7 +25,7 @@ export async function GET(req) {
 }
 export async function POST(req) {
   try {
-    origin(req);
+    const requestOrigin = origin(req);
     check(
       Number(req.headers.get("content-length") || 0) <= 256000,
       "Form is too large.",
@@ -46,7 +46,7 @@ export async function POST(req) {
       const res = NextResponse.json({ ok: true });
       res.cookies.set(cookieName, token, {
         httpOnly: true,
-        secure: process.env.APP_ORIGIN?.startsWith("https://"),
+        secure: requestOrigin.startsWith("https://"),
         sameSite: "lax",
         path: "/",
         maxAge: 86400,
@@ -55,7 +55,7 @@ export async function POST(req) {
     }
     const user = await identity(req);
     if (b.action === "invite")
-      return Response.json(await invite(user, b.payload));
+      return Response.json(await invite(user, b.payload, requestOrigin));
     if (b.action === "logout") {
       await logout(req);
       const res = NextResponse.json({ ok: true });

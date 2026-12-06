@@ -345,7 +345,10 @@ test("isolated PostgreSQL shipment lifecycle", async (t) => {
         const n = await reminders(pool, "2099-12-31");
         assert.ok(n > 0);
         assert.equal(await reminders(pool, "2099-12-31"), 0);
-        const url = (await invite(users.Admin, { id: im.id })).url;
+        const url = (
+          await invite(users.Admin, { id: im.id }, "https://uat.rainbow.test")
+        ).url;
+        assert.equal(new URL(url).origin, "https://uat.rainbow.test");
         const token = url.split("#setup=")[1];
         await redeem({ token, password: randomUUID() });
         await assert.rejects(
@@ -463,6 +466,8 @@ test("isolated PostgreSQL shipment lifecycle", async (t) => {
     if (sink) await new Promise((resolve) => sink.close(resolve));
     await pool.query("drop schema " + schema + " cascade");
     await pool.end();
-    await rmdir(uploads);
+    await rmdir(uploads).catch((error) => {
+      if (error.code !== "ENOENT") throw error;
+    });
   }
 });

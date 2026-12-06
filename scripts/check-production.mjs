@@ -3,14 +3,22 @@ const errors = [];
 const requireValue = (k) => {
   if (!process.env[k]?.trim()) errors.push("Set " + k);
 };
-for (const key of ["DATABASE_URL", "APP_ORIGIN", "CLAMD_HOST", "CRON_SECRET"])
+for (const key of ["DATABASE_URL", "CLAMD_HOST", "CRON_SECRET"])
   requireValue(key);
 if (process.env.APP_ENV !== "production") errors.push("Set APP_ENV=production");
-try {
-  if (new URL(process.env.APP_ORIGIN).protocol !== "https:")
-    errors.push("APP_ORIGIN requires HTTPS");
-} catch {
-  errors.push("APP_ORIGIN is invalid");
+if (process.env.VERCEL !== "1") {
+  requireValue("APP_ORIGIN");
+  if (process.env.APP_ORIGIN) {
+    try {
+      const url = new URL(process.env.APP_ORIGIN);
+      if (url.protocol !== "https:" || url.origin !== process.env.APP_ORIGIN)
+        errors.push(
+          "Set APP_ORIGIN to the exact HTTPS origin with no trailing slash",
+        );
+    } catch {
+      errors.push("APP_ORIGIN is invalid");
+    }
+  }
 }
 if ((process.env.CRON_SECRET || "").length < 32)
   errors.push("Use a random CRON_SECRET of 32 or more characters");
