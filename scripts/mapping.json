@@ -1,0 +1,107 @@
+{
+  "Export.xlsx": [
+    {
+      "key": "EXP",
+      "name": "Standard Export",
+      "stages": [
+        ["PFI & Order", 5],
+        ["Sales Invoice & Imports", 2],
+        ["Shipping Follow-up", 4],
+        ["Export Set & Docs", 5],
+        ["Dispatch & Tracking", 5],
+        ["Shipment Data & Costs", 10]
+      ],
+      "rules": {}
+    }
+  ],
+  "import flow excel ex works (1).xlsx": [
+    {
+      "key": "DAP",
+      "name": "Road - DAP Order",
+      "stages": [
+        ["Procurement & Payment", 4],
+        ["Supplier Follow-up", 4],
+        ["Loading", 2],
+        ["Customs", 3],
+        ["Delivery", 2],
+        ["Closure", 3]
+      ],
+      "rules": {}
+    },
+    {
+      "key": "RXW",
+      "name": "Road - Ex Works Order",
+      "stages": [
+        ["Transport Booking", 2],
+        ["Procurement", 5],
+        ["Collection", 5],
+        ["Customs", 3],
+        ["Offloading", 2],
+        ["Payments", 4]
+      ],
+      "rules": {}
+    },
+    {
+      "key": "LXW",
+      "name": "Local - Ex Works Order",
+      "stages": [
+        ["Procurement", 4],
+        ["Transfer", 4],
+        ["Bill of Entry", 3],
+        ["Receipt & Accounts", 3]
+      ],
+      "rules": {}
+    }
+  ],
+  "IMPORT WORK FLOW EXCEL 2026.xlsx": [
+    {
+      "key": "NF",
+      "name": "Non-Food Shipment",
+      "stages": [
+        ["Procurement", 4],
+        ["Payment & LC", 6],
+        ["Freight & Insurance", 1],
+        ["Labels", 1],
+        ["Shipment & Export", 2],
+        ["Document Verification", 9],
+        ["Shipping Line & DO", 5],
+        ["BoE & Approvals", 2],
+        ["Transport", 2],
+        ["Warehouse & Closure", 6]
+      ],
+      "rules": {
+        "adv": [5, 6],
+        "lc": [7, 8, 9, 10],
+        "fob": [11],
+        "direct": [14, 17, 20, 21, 23],
+        "stock": [24]
+      }
+    },
+    {
+      "key": "FD",
+      "name": "Food Shipment",
+      "stages": [
+        ["Procurement & Order Confirmation", 4],
+        ["Payment & Letter of Credit", 7],
+        ["Freight & Marine Insurance", 2],
+        ["Food Labels (Arabic)", 4],
+        ["Dubai Municipality Barcode", 5],
+        ["Health Certificates", 1],
+        ["Shipment & Export Coordination", 2],
+        ["Document Verification", 9],
+        ["Shipping Line & Delivery Order", 5],
+        ["Bill of Entry & Approvals", 2],
+        ["Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release", 13],
+        ["Warehouse & Closure", 6]
+      ],
+      "rules": {
+        "adv": [5, 6, 7],
+        "lc": [8, 9, 10, 11],
+        "fob": [12, 13],
+        "dm": [19, 20, 21],
+        "direct": [25, 28, 31, 32, 34],
+        "stock": [35]
+      }
+    }
+  ]
+}

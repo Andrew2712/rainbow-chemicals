@@ -1,0 +1,64 @@
+name: rainbow-operations-uat
+x-app: &app
+  image: rainbow-operations:uat
+  build: .
+  environment: &settings
+    DATABASE_URL: postgresql://rainbow:${POSTGRES_PASSWORD:?Set a generated hexadecimal POSTGRES_PASSWORD}@db:5432/rainbow_uat
+    APP_ENV: uat
+    APP_ORIGIN: http://localhost:${UAT_PORT:-3100}
+    MAILPIT_HOST: mailpit
+    MAILPIT_PORT: 1025
+    EMAIL_MODE: sandbox
+    UPLOAD_DIR: /app/uploads
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: rainbow
+      POSTGRES_DB: rainbow_uat
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rainbow -d rainbow_uat"]
+      interval: 4s
+      timeout: 3s
+      retries: 30
+  mailpit:
+    image: axllent/mailpit:latest
+    restart: unless-stopped
+    ports: ["127.0.0.1:${UAT_INBOX_PORT:-8026}:8025"]
+  setup:
+    <<: *app
+    environment:
+      <<: *settings
+      NODE_ENV: development
+      DEMO_ACCOUNTS_FILE: /credentials/.test-accounts
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./.uat:/credentials
+    command: ["sh","-ec","npm run db:migrate && npm run db:demo && npm run db:examples"]
+  web:
+    <<: *app
+    restart: unless-stopped
+    depends_on:
+      setup:
+        condition: service_completed_successfully
+      mailpit:
+        condition: service_started
+    ports: ["127.0.0.1:${UAT_PORT:-3100}:3000"]
+    volumes:
+      - files:/app/uploads
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+volumes:
+  database:
+  files:
+
+

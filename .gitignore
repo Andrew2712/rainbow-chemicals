@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.test-cluster
+.uat/
+.test-accounts
+node_modules/
+.next/
+uploads/
+*.log
+*.tsbuildinfo
+test-results/
+playwright-report/
+Rainbow-Operations-MVP.zip
+

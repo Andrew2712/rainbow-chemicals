@@ -1,0 +1,1330 @@
+[
+  {
+    "key": "EXP",
+    "name": "Standard Export",
+    "department": "Export",
+    "source": "Export.xlsx",
+    "sheet": "Sheet1",
+    "steps": [
+      {
+        "original": "issue pfi ",
+        "name": "issue pfi",
+        "stage": "PFI & Order",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "date of pfi ",
+        "name": "date of pfi",
+        "stage": "PFI & Order",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "check payment record /limit /finance ",
+        "name": "check payment record /limit /finance",
+        "stage": "PFI & Order",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "send pfi to customer ",
+        "name": "send pfi to customer",
+        "stage": "PFI & Order",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow order  confirmation/customer po  ",
+        "name": "follow order confirmation/customer po",
+        "stage": "PFI & Order",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "prepare SI /check last record ",
+        "name": "prepare SI /check last record",
+        "stage": "Sales Invoice & Imports",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "notified imports team for confirmed order /Request po 2",
+        "name": "notified imports team for confirmed order /Request po 2",
+        "stage": "Sales Invoice & Imports",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow vessel schedule ",
+        "name": "follow vessel schedule",
+        "stage": "Shipping Follow-up",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow copy documents",
+        "name": "follow copy documents",
+        "stage": "Shipping Follow-up",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow originals ",
+        "name": "follow originals",
+        "stage": "Shipping Follow-up",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "switching /if required ",
+        "name": "switching /if required",
+        "stage": "Shipping Follow-up",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "prepare export set ",
+        "name": "prepare export set",
+        "stage": "Export Set & Docs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "send copy set to customer for checking ",
+        "name": "send copy set to customer for checking",
+        "stage": "Export Set & Docs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "arrange marine insurrance if requird",
+        "name": "arrange marine insurrance if requird",
+        "stage": "Export Set & Docs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "apply coo ",
+        "name": "apply coo",
+        "stage": "Export Set & Docs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "finalexport set ",
+        "name": "finalexport set",
+        "stage": "Export Set & Docs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "scan the docs  for filling ",
+        "name": "scan the docs for filling",
+        "stage": "Dispatch & Tracking",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "send export set via email to customer ",
+        "name": "send export set via email to customer",
+        "stage": "Dispatch & Tracking",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "dispatch originals via bank or courier ",
+        "name": "dispatch originals via bank or courier",
+        "stage": "Dispatch & Tracking",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow tracking ",
+        "name": "follow tracking",
+        "stage": "Dispatch & Tracking",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "update status ",
+        "name": "update status",
+        "stage": "Dispatch & Tracking",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "track the order eta at destinatio n ",
+        "name": "track the order eta at destinatio n",
+        "stage": "Shipment Data & Costs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "carrier name ",
+        "name": "carrier name",
+        "stage": "Shipment Data & Costs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "BL #",
+        "name": "BL #",
+        "stage": "Shipment Data & Costs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "freight booked by agent name ",
+        "name": "freight booked by agent name",
+        "stage": "Shipment Data & Costs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "freight value ",
+        "name": "freight value",
+        "stage": "Shipment Data & Costs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "coo cost ",
+        "name": "coo cost",
+        "stage": "Shipment Data & Costs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "marine cost ",
+        "name": "marine cost",
+        "stage": "Shipment Data & Costs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "any other certificate cost ",
+        "name": "any other certificate cost",
+        "stage": "Shipment Data & Costs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "total cost ",
+        "name": "total cost",
+        "stage": "Shipment Data & Costs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "update final status ",
+        "name": "update final status",
+        "stage": "Shipment Data & Costs",
+        "regulatory": false,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "key": "DAP",
+    "name": "Road - DAP Order",
+    "department": "Import",
+    "source": "import flow excel ex works (1).xlsx",
+    "sheet": "ROAD - DAP ORDER  (1)",
+    "steps": [
+      {
+        "original": "follow PO from procurement  ",
+        "name": "follow PO from procurement",
+        "stage": "Procurement & Payment",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "date of po",
+        "name": "date of po",
+        "stage": "Procurement & Payment",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "check payment record /limit /finance ",
+        "name": "check payment record /limit /finance",
+        "stage": "Procurement & Payment",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "send PO to supplier ",
+        "name": "send PO to supplier",
+        "stage": "Procurement & Payment",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow Supplier PI ",
+        "name": "follow Supplier PI",
+        "stage": "Supplier Follow-up",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow shipment schedule for delivery - DAP",
+        "name": "follow shipment schedule for delivery - DAP",
+        "stage": "Supplier Follow-up",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "Follow vechile /Contact details - DAP ",
+        "name": "Follow vechile /Contact details - DAP",
+        "stage": "Supplier Follow-up",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow full set documents from supplier",
+        "name": "follow full set documents from supplier",
+        "stage": "Supplier Follow-up",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow transporter for loading ",
+        "name": "follow transporter for loading",
+        "stage": "Loading",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow for photos/labels material ",
+        "name": "follow for photos/labels material",
+        "stage": "Loading",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "share documents with uae agent",
+        "name": "share documents with uae agent",
+        "stage": "Customs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow for Bill of entry",
+        "name": "follow for Bill of entry",
+        "stage": "Customs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "share bill of entry with driver",
+        "name": "share bill of entry with driver",
+        "stage": "Customs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "coordination with driver offloading material",
+        "name": "coordination with driver offloading material",
+        "stage": "Delivery",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow expenses costs with warehouse team",
+        "name": "follow expenses costs with warehouse team",
+        "stage": "Delivery",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "scan the bills  road shipments",
+        "name": "scan the bills road shipments",
+        "stage": "Closure",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow with accounts team for payment to supplier ",
+        "name": "follow with accounts team for payment to supplier",
+        "stage": "Closure",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "update excel sheet ",
+        "name": "update excel sheet",
+        "stage": "Closure",
+        "regulatory": false,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "key": "RXW",
+    "name": "Road - Ex Works Order",
+    "department": "Import",
+    "source": "import flow excel ex works (1).xlsx",
+    "sheet": "ROAD - EX WORKS ORDER  (2)",
+    "steps": [
+      {
+        "original": "Rate booked transporter name ",
+        "name": "Rate booked transporter name",
+        "stage": "Transport Booking",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "rate of transporter ",
+        "name": "rate of transporter",
+        "stage": "Transport Booking",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow PO from procurement  ",
+        "name": "follow PO from procurement",
+        "stage": "Procurement",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "date of po",
+        "name": "date of po",
+        "stage": "Procurement",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "check payment record /limit /finance ",
+        "name": "check payment record /limit /finance",
+        "stage": "Procurement",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "send PO to supplier ",
+        "name": "send PO to supplier",
+        "stage": "Procurement",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow Supplier PI ",
+        "name": "follow Supplier PI",
+        "stage": "Procurement",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow shipment schedule for collection",
+        "name": "follow shipment schedule for collection",
+        "stage": "Collection",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "Follow vechile /Contact details frm transporter",
+        "name": "Follow vechile /Contact details frm transporter",
+        "stage": "Collection",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow full set documents from supplier",
+        "name": "follow full set documents from supplier",
+        "stage": "Collection",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow transporter for loading ",
+        "name": "follow transporter for loading",
+        "stage": "Collection",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow for photos/labels material ",
+        "name": "follow for photos/labels material",
+        "stage": "Collection",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "share documents with uae agent",
+        "name": "share documents with uae agent",
+        "stage": "Customs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow for Bill of entry",
+        "name": "follow for Bill of entry",
+        "stage": "Customs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "share bill of entry with driver",
+        "name": "share bill of entry with driver",
+        "stage": "Customs",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "coordination with driver offloading material",
+        "name": "coordination with driver offloading material",
+        "stage": "Offloading",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow expenses costs with warehouse team",
+        "name": "follow expenses costs with warehouse team",
+        "stage": "Offloading",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "scan the bills  road shipments",
+        "name": "scan the bills road shipments",
+        "stage": "Payments",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow accounts team for payment to supplier ",
+        "name": "follow accounts team for payment to supplier",
+        "stage": "Payments",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow accounts team payment to transporter",
+        "name": "follow accounts team payment to transporter",
+        "stage": "Payments",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow for payment to UAE clearance ",
+        "name": "follow for payment to UAE clearance",
+        "stage": "Payments",
+        "regulatory": false,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "key": "LXW",
+    "name": "Local - Ex Works Order",
+    "department": "Import",
+    "source": "import flow excel ex works (1).xlsx",
+    "sheet": "LOCAL- EX WORKS ORDER  ",
+    "steps": [
+      {
+        "original": "follow PO from procurement  ",
+        "name": "follow PO from procurement",
+        "stage": "Procurement",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "date of po",
+        "name": "date of po",
+        "stage": "Procurement",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "send PO to supplier ",
+        "name": "send PO to supplier",
+        "stage": "Procurement",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow Supplier PI ",
+        "name": "follow Supplier PI",
+        "stage": "Procurement",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow shipment schedule for internal transfer of material",
+        "name": "follow shipment schedule for internal transfer of material",
+        "stage": "Transfer",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow Transfer of documents from supplier",
+        "name": "follow Transfer of documents from supplier",
+        "stage": "Transfer",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow with warehouse team for internal transfer  ",
+        "name": "follow with warehouse team for internal transfer",
+        "stage": "Transfer",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow for photos/labels material ",
+        "name": "follow for photos/labels material",
+        "stage": "Transfer",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow for Bill of entry",
+        "name": "follow for Bill of entry",
+        "stage": "Bill of Entry",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "share bill of entry with supplier/warehouse team",
+        "name": "share bill of entry with supplier/warehouse team",
+        "stage": "Bill of Entry",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "update status internal transfer ",
+        "name": "update status internal transfer",
+        "stage": "Bill of Entry",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow for GRN from warehouse team",
+        "name": "follow for GRN from warehouse team",
+        "stage": "Receipt & Accounts",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "share with accounts team enter purchase ",
+        "name": "share with accounts team enter purchase",
+        "stage": "Receipt & Accounts",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "follow for supplier invoice from shipper ",
+        "name": "follow for supplier invoice from shipper",
+        "stage": "Receipt & Accounts",
+        "regulatory": false,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "key": "NF",
+    "name": "Non-Food Shipment",
+    "department": "Import",
+    "source": "IMPORT WORK FLOW EXCEL 2026.xlsx",
+    "sheet": "NON FOOD SHIPMNETS ",
+    "steps": [
+      {
+        "original": "GET PO FROM PROCUREMENT",
+        "name": "GET PO FROM PROCUREMENT",
+        "stage": "Procurement",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "GET THE SIGNED PI AND SALES CONTRACT FROM PROCUREMENT",
+        "name": "GET THE SIGNED PI AND SALES CONTRACT FROM PROCUREMENT",
+        "stage": "Procurement",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "SEND PO TO THE VENDOR",
+        "name": "SEND PO TO THE VENDOR",
+        "stage": "Procurement",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "FOLLOW UP ORDER CONFIRMATION",
+        "name": "FOLLOW UP ORDER CONFIRMATION",
+        "stage": "Procurement",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "IF PAYMNET IS ADVANCE PAY",
+        "name": "IF PAYMNET IS ADVANCE PAY",
+        "stage": "Payment & LC",
+        "regulatory": false,
+        "condition": "adv"
+      },
+      {
+        "original": "SHARE PAYMNET SWIFT",
+        "name": "SHARE PAYMNET SWIFT",
+        "stage": "Payment & LC",
+        "regulatory": false,
+        "condition": "adv"
+      },
+      {
+        "original": "IF LC, SHARE LC DRAFT",
+        "name": "IF LC, SHARE LC DRAFT",
+        "stage": "Payment & LC",
+        "regulatory": false,
+        "condition": "lc"
+      },
+      {
+        "original": "GET CORRECTIONS FROM SHIPPER",
+        "name": "GET CORRECTIONS FROM SHIPPER",
+        "stage": "Payment & LC",
+        "regulatory": false,
+        "condition": "lc"
+      },
+      {
+        "original": "SHARE WITH BANK AND GET FINAL LC",
+        "name": "SHARE WITH BANK AND GET FINAL LC",
+        "stage": "Payment & LC",
+        "regulatory": false,
+        "condition": "lc"
+      },
+      {
+        "original": "SHARE FINAL LC WITH SHIPPER",
+        "name": "SHARE FINAL LC WITH SHIPPER",
+        "stage": "Payment & LC",
+        "regulatory": false,
+        "condition": "lc"
+      },
+      {
+        "original": "IF FOB CHECK FREIGHTS AND BOOK VESSELA S PER CARO READINESS, BOOK MARINE INSURANCE",
+        "name": "IF FOB CHECK FREIGHTS AND BOOK VESSELA S PER CARO READINESS, BOOK MARINE INSURANCE",
+        "stage": "Freight & Insurance",
+        "regulatory": false,
+        "condition": "fob"
+      },
+      {
+        "original": "SHARE LABEL AND PACKING REQUIREMNET WITH SHIPPER",
+        "name": "SHARE LABEL AND PACKING REQUIREMNET WITH SHIPPER",
+        "stage": "Labels",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "FOLLOW UP SHIPMENT SCHEDULE",
+        "name": "FOLLOW UP SHIPMENT SCHEDULE",
+        "stage": "Shipment & Export",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "IF DIRECT SHIPMENT SHARE THE SCHEDULE WITH EXPORTS",
+        "name": "IF DIRECT SHIPMENT SHARE THE SCHEDULE WITH EXPORTS",
+        "stage": "Shipment & Export",
+        "regulatory": false,
+        "condition": "direct"
+      },
+      {
+        "original": "FOLLOW UP DRAFT DOCS",
+        "name": "FOLLOW UP DRAFT DOCS",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "CHECK DRAFT DOCA",
+        "name": "CHECK DRAFT DOCA",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "CHECK WITH EXPORTS IF DIRECT SHIP",
+        "name": "CHECK WITH EXPORTS IF DIRECT SHIP",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": "direct"
+      },
+      {
+        "original": "CONFIRM SHIPPPER ON DOCS",
+        "name": "CONFIRM SHIPPPER ON DOCS",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "FOLLOW UP COPY DOCUMENTS",
+        "name": "FOLLOW UP COPY DOCUMENTS",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "SHARE COPY DOCUMENTS WITH EXPORT IF DIRECT",
+        "name": "SHARE COPY DOCUMENTS WITH EXPORT IF DIRECT",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": "direct"
+      },
+      {
+        "original": "REQUEST PURCHASE FROM ACCOUNTS IF DIRECT SHUP",
+        "name": "REQUEST PURCHASE FROM ACCOUNTS IF DIRECT SHUP",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": "direct"
+      },
+      {
+        "original": "FOLLOW UP ORIGINALS",
+        "name": "FOLLOW UP ORIGINALS",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "IF DIRECT HANDOVER RELEATED DOCS TO EXPORTS",
+        "name": "IF DIRECT HANDOVER RELEATED DOCS TO EXPORTS",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": "direct"
+      },
+      {
+        "original": "IF STOCK SHIPMENT",
+        "name": "IF STOCK SHIPMENT",
+        "stage": "Shipping Line & DO",
+        "regulatory": false,
+        "condition": "stock"
+      },
+      {
+        "original": "CHECK WITH SHIPPING LINE",
+        "name": "CHECK WITH SHIPPING LINE",
+        "stage": "Shipping Line & DO",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "APPLY DO",
+        "name": "APPLY DO",
+        "stage": "Shipping Line & DO",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "PAY FEES",
+        "name": "PAY FEES",
+        "stage": "Shipping Line & DO",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "GET DO ",
+        "name": "GET DO",
+        "stage": "Shipping Line & DO",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "SHARE DOCS WITH AGENT FOR PASSING BOE",
+        "name": "SHARE DOCS WITH AGENT FOR PASSING BOE",
+        "stage": "BoE & Approvals",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "APPLY NECESSARY APPROVALS AS PER BOE",
+        "name": "APPLY NECESSARY APPROVALS AS PER BOE",
+        "stage": "BoE & Approvals",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "ARRANGE TRANSPORTATION",
+        "name": "ARRANGE TRANSPORTATION",
+        "stage": "Transport",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "TRANSPORT TO WAREHOUSE WHERE IT IS NEEDED",
+        "name": "TRANSPORT TO WAREHOUSE WHERE IT IS NEEDED",
+        "stage": "Transport",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "GET GRR",
+        "name": "GET GRR",
+        "stage": "Warehouse & Closure",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "GET PURCHASE ENTERED",
+        "name": "GET PURCHASE ENTERED",
+        "stage": "Warehouse & Closure",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "ENSURE PO CLOSURE",
+        "name": "ENSURE PO CLOSURE",
+        "stage": "Warehouse & Closure",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "UPDATE SHARED DOCS FOLDER BY PUTTING NECESSARY DOCS FOR SALES TEAM IN FOLDER",
+        "name": "UPDATE SHARED DOCS FOLDER BY PUTTING NECESSARY DOCS FOR SALES TEAM IN FOLDER",
+        "stage": "Warehouse & Closure",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "INFORM RELATED SALES FOR STOCK ARRIVAL",
+        "name": "INFORM RELATED SALES FOR STOCK ARRIVAL",
+        "stage": "Warehouse & Closure",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "FILE ORIGINAL DOCUMENST",
+        "name": "FILE ORIGINAL DOCUMENST",
+        "stage": "Warehouse & Closure",
+        "regulatory": false,
+        "condition": null
+      }
+    ]
+  },
+  {
+    "key": "FD",
+    "name": "Food Shipment",
+    "department": "Import",
+    "source": "IMPORT WORK FLOW EXCEL 2026.xlsx",
+    "sheet": "FOOD SHIPMNETS",
+    "steps": [
+      {
+        "original": "GET PO FROM PROCUREMENT",
+        "name": "GET PO FROM PROCUREMENT",
+        "stage": "Procurement & Order Confirmation",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "GET THE SIGNED PI AND SALES CONTRACT FROM PROCUREMENT",
+        "name": "GET THE SIGNED PI AND SALES CONTRACT FROM PROCUREMENT",
+        "stage": "Procurement & Order Confirmation",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "SEND PO TO THE VENDOR",
+        "name": "SEND PO TO THE VENDOR",
+        "stage": "Procurement & Order Confirmation",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "FOLLOW UP ORDER CONFIRMATION",
+        "name": "FOLLOW UP ORDER CONFIRMATION",
+        "stage": "Procurement & Order Confirmation",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "IF PAYMNET IS ADVANCE ",
+        "name": "IF PAYMNET IS ADVANCE",
+        "stage": "Payment & Letter of Credit",
+        "regulatory": false,
+        "condition": "adv"
+      },
+      {
+        "original": "ASK ACCOUNTS TO PAY ",
+        "name": "ASK ACCOUNTS TO PAY",
+        "stage": "Payment & Letter of Credit",
+        "regulatory": false,
+        "condition": "adv"
+      },
+      {
+        "original": "SHARE PAYMNET SWIFT WITH SHIPPER",
+        "name": "SHARE PAYMNET SWIFT WITH SHIPPER",
+        "stage": "Payment & Letter of Credit",
+        "regulatory": false,
+        "condition": "adv"
+      },
+      {
+        "original": "IF LC, SHARE LC DRAFT",
+        "name": "IF LC, SHARE LC DRAFT",
+        "stage": "Payment & Letter of Credit",
+        "regulatory": false,
+        "condition": "lc"
+      },
+      {
+        "original": "GET CORRECTIONS FROM SHIPPER",
+        "name": "GET CORRECTIONS FROM SHIPPER",
+        "stage": "Payment & Letter of Credit",
+        "regulatory": false,
+        "condition": "lc"
+      },
+      {
+        "original": "SHARE WITH BANK AND GET FINAL LC",
+        "name": "SHARE WITH BANK AND GET FINAL LC",
+        "stage": "Payment & Letter of Credit",
+        "regulatory": false,
+        "condition": "lc"
+      },
+      {
+        "original": "SHARE FINAL LC WITH SHIPPER",
+        "name": "SHARE FINAL LC WITH SHIPPER",
+        "stage": "Payment & Letter of Credit",
+        "regulatory": false,
+        "condition": "lc"
+      },
+      {
+        "original": "IF FOB CHECK FREIGHTS AND BOOK VESSELA S PER CARO READINESS, ",
+        "name": "IF FOB CHECK FREIGHTS AND BOOK VESSELA S PER CARO READINESS,",
+        "stage": "Freight & Marine Insurance",
+        "regulatory": false,
+        "condition": "fob"
+      },
+      {
+        "original": "BOOK MARINE INSURANCE",
+        "name": "BOOK MARINE INSURANCE",
+        "stage": "Freight & Marine Insurance",
+        "regulatory": false,
+        "condition": "fob"
+      },
+      {
+        "original": "IF FOOD GET LABEL DATA",
+        "name": "IF FOOD GET LABEL DATA",
+        "stage": "Food Labels (Arabic)",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "TRANSLATE LABEL IN ARABIC",
+        "name": "TRANSLATE LABEL IN ARABIC",
+        "stage": "Food Labels (Arabic)",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "SHARE TRANSLATED LABEL WITH SHIPPER",
+        "name": "SHARE TRANSLATED LABEL WITH SHIPPER",
+        "stage": "Food Labels (Arabic)",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "SHARE LABEL PACKING REQUIREMNET WITH SHIPPER",
+        "name": "SHARE LABEL PACKING REQUIREMNET WITH SHIPPER",
+        "stage": "Food Labels (Arabic)",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "CHECK IF DM BAR CODE APPLICATION IS REQUIRED",
+        "name": "CHECK IF DM BAR CODE APPLICATION IS REQUIRED",
+        "stage": "Dubai Municipality Barcode",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "IF YES, GET LABEL AND PACKAGING PHOTO",
+        "name": "IF YES, GET LABEL AND PACKAGING PHOTO",
+        "stage": "Dubai Municipality Barcode",
+        "regulatory": true,
+        "condition": "dm"
+      },
+      {
+        "original": "APPLY DM BAR CODE IN DUBAI MUNCIPALITY",
+        "name": "APPLY DM BAR CODE IN DUBAI MUNCIPALITY",
+        "stage": "Dubai Municipality Barcode",
+        "regulatory": true,
+        "condition": "dm"
+      },
+      {
+        "original": "GET BAR CODE AND ENTER IN THE SHEET",
+        "name": "GET BAR CODE AND ENTER IN THE SHEET",
+        "stage": "Dubai Municipality Barcode",
+        "regulatory": true,
+        "condition": "dm"
+      },
+      {
+        "original": "ENSURE LABELS ARE TRANSLATED AND PASTED ON PACKAGES",
+        "name": "ENSURE LABELS ARE TRANSLATED AND PASTED ON PACKAGES",
+        "stage": "Dubai Municipality Barcode",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "ENSURE HEALTH CERTIFCATE AND NECESSARY FOOD DOCS ARE PREPARED BY SHIPPER",
+        "name": "ENSURE HEALTH CERTIFCATE AND NECESSARY FOOD DOCS ARE PREPARED BY SHIPPER",
+        "stage": "Health Certificates",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "FOLLOW UP SHIPMENT SCHEDULE",
+        "name": "FOLLOW UP SHIPMENT SCHEDULE",
+        "stage": "Shipment & Export Coordination",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "IF DIRECT SHIPMENT SHARE THE SCHEDULE WITH EXPORTS",
+        "name": "IF DIRECT SHIPMENT SHARE THE SCHEDULE WITH EXPORTS",
+        "stage": "Shipment & Export Coordination",
+        "regulatory": false,
+        "condition": "direct"
+      },
+      {
+        "original": "FOLLOW UP DRAFT DOCS",
+        "name": "FOLLOW UP DRAFT DOCS",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "CHECK DRAFT DOCA",
+        "name": "CHECK DRAFT DOCA",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "CHECK WITH EXPORTS IF DIRECT SHIP",
+        "name": "CHECK WITH EXPORTS IF DIRECT SHIP",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": "direct"
+      },
+      {
+        "original": "CONFIRM SHIPPPER ON DOCS",
+        "name": "CONFIRM SHIPPPER ON DOCS",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "FOLLOW UP COPY DOCUMENTS",
+        "name": "FOLLOW UP COPY DOCUMENTS",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "SHARE COPY DOCUMENTS WITH EXPORT IF DIRECT",
+        "name": "SHARE COPY DOCUMENTS WITH EXPORT IF DIRECT",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": "direct"
+      },
+      {
+        "original": "REQUEST PURCHASE FROM ACCOUNTS IF DIRECT SHUP",
+        "name": "REQUEST PURCHASE FROM ACCOUNTS IF DIRECT SHUP",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": "direct"
+      },
+      {
+        "original": "FOLLOW UP ORIGINALS",
+        "name": "FOLLOW UP ORIGINALS",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "IF DIRECT HANDOVER RELEATED DOCS TO EXPORTS",
+        "name": "IF DIRECT HANDOVER RELEATED DOCS TO EXPORTS",
+        "stage": "Document Verification",
+        "regulatory": false,
+        "condition": "direct"
+      },
+      {
+        "original": "IF STOCK SHIPMENT",
+        "name": "IF STOCK SHIPMENT",
+        "stage": "Shipping Line & Delivery Order",
+        "regulatory": false,
+        "condition": "stock"
+      },
+      {
+        "original": "CHECK WITH SHIPPING LINE",
+        "name": "CHECK WITH SHIPPING LINE",
+        "stage": "Shipping Line & Delivery Order",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "APPLY DO",
+        "name": "APPLY DO",
+        "stage": "Shipping Line & Delivery Order",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "PAY FEES",
+        "name": "PAY FEES",
+        "stage": "Shipping Line & Delivery Order",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "GET DO ",
+        "name": "GET DO",
+        "stage": "Shipping Line & Delivery Order",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "SHARE DOCS WITH AGENT FOR PASSING BOE",
+        "name": "SHARE DOCS WITH AGENT FOR PASSING BOE",
+        "stage": "Bill of Entry & Approvals",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "APPLY NECESSARY APPROVALS AS PER BOE",
+        "name": "APPLY NECESSARY APPROVALS AS PER BOE",
+        "stage": "Bill of Entry & Approvals",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "APPLY FIRS IN DUBAI MUNCIPALITY",
+        "name": "APPLY FIRS IN DUBAI MUNCIPALITY",
+        "stage": "Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "APPLY PHE IN AJMAN AND PAY",
+        "name": "APPLY PHE IN AJMAN AND PAY",
+        "stage": "Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "GET IRS PAYMNET DONE",
+        "name": "GET IRS PAYMNET DONE",
+        "stage": "Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "GET BOTH DESTINATION AND SORCE APPROVAL",
+        "name": "GET BOTH DESTINATION AND SORCE APPROVAL",
+        "stage": "Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "LINK IRS AND PHE",
+        "name": "LINK IRS AND PHE",
+        "stage": "Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "GIVE PAYMENT PROOFS TO DRIVER",
+        "name": "GIVE PAYMENT PROOFS TO DRIVER",
+        "stage": "Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "GET INSPECTIONS DONE",
+        "name": "GET INSPECTIONS DONE",
+        "stage": "Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "BRING CONSIGNMNET TO AJMAN W/H",
+        "name": "BRING CONSIGNMNET TO AJMAN W/H",
+        "stage": "Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "ARRANGE AJMAN MUNCIPALITY INSECTION",
+        "name": "ARRANGE AJMAN MUNCIPALITY INSECTION",
+        "stage": "Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "DO SAMPLE TESTING",
+        "name": "DO SAMPLE TESTING",
+        "stage": "Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "GET REPORT",
+        "name": "GET REPORT",
+        "stage": "Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "ATTACH IN PHE",
+        "name": "ATTACH IN PHE",
+        "stage": "Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "GET AJMAN FOOD RELASE",
+        "name": "GET AJMAN FOOD RELASE",
+        "stage": "Food Clearance: FIRS, PHE, IRS, Inspection, Testing, Release",
+        "regulatory": true,
+        "condition": null
+      },
+      {
+        "original": "GET GRR",
+        "name": "GET GRR",
+        "stage": "Warehouse & Closure",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "GET PURCHASE ENTERED",
+        "name": "GET PURCHASE ENTERED",
+        "stage": "Warehouse & Closure",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "ENSURE PO CLOSURE",
+        "name": "ENSURE PO CLOSURE",
+        "stage": "Warehouse & Closure",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "UPDATE SHARED DOCS FOLDER BY PUTTING NECESSARY DOCS FOR SALES TEAM IN FOLDER",
+        "name": "UPDATE SHARED DOCS FOLDER BY PUTTING NECESSARY DOCS FOR SALES TEAM IN FOLDER",
+        "stage": "Warehouse & Closure",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "INFORM RELATED SALES FOR STOCK ARRIVAL",
+        "name": "INFORM RELATED SALES FOR STOCK ARRIVAL",
+        "stage": "Warehouse & Closure",
+        "regulatory": false,
+        "condition": null
+      },
+      {
+        "original": "FILE ORIGINAL DOCUMENST",
+        "name": "FILE ORIGINAL DOCUMENST",
+        "stage": "Warehouse & Closure",
+        "regulatory": false,
+        "condition": null
+      }
+    ]
+  }
+]

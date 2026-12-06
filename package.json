@@ -1,0 +1,57 @@
+{
+  "name": "rainbow-operations",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test tests/domain.test.mjs tests/workflow.test.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:migrate": "node scripts/setup.mjs migrate",
+    "db:neon": "node scripts/setup-neon.mjs",
+    "db:demo": "node scripts/setup.mjs demo",
+    "db:admin": "node scripts/setup.mjs admin",
+    "test:integration": "node --test tests/integration.test.mjs",
+    "lint": "eslint app lib scripts tests",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test:browser": "node tests/browser.mjs",
+    "reminders": "node scripts/reminders.mjs",
+    "db:examples": "node scripts/examples.mjs",
+    "check:production": "node scripts/check-production.mjs",
+    "uat": "node scripts/workstation.mjs"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1185.0",
+    "@aws-sdk/s3-request-presigner": "^3.1185.0",
+    "@node-rs/argon2": "^2.2.2",
+    "decimal.js": "^10.6.0",
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0",
+    "jszip": "3.10.1",
+    "next": "^15.5.29",
+    "nodemailer": "^10.6.3",
+    "pdfkit": "^0.21.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "smtp-server": "^3.21.9",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0"
+  },
+  "overrides": {
+    "postcss": "8.5.23"
+  }
+}

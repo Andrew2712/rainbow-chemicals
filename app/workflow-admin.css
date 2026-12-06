@@ -1,0 +1,113 @@
+.workflow-admin :is(td, th):last-child {
+  white-space: normal;
+}
+.workflow-admin[aria-busy="true"] .content {
+  cursor: progress;
+}
+.workflow-admin .workflow-row-actions {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.workflow-admin .workflow-row-actions button {
+  padding: 5px 8px;
+  white-space: nowrap;
+}
+.workflow-editor header p {
+  margin: 5px 0 0;
+  color: var(--muted);
+}
+.workflow-metadata,
+.workflow-layout {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 16px;
+}
+.workflow-step-table {
+  min-width: 1050px;
+}
+.workflow-step-table td {
+  padding: 8px;
+}
+.workflow-step-table td:nth-child(2) {
+  min-width: 150px;
+}
+.workflow-step-table input:not([type="checkbox"]) {
+  width: 100%;
+  min-width: 105px;
+}
+.workflow-step-table input.workflow-offset {
+  min-width: 58px;
+  width: 58px;
+}
+.workflow-step-table select {
+  max-width: 140px;
+}
+.workflow-grip {
+  cursor: grab;
+  white-space: nowrap;
+}
+.workflow-muted {
+  color: var(--muted);
+}
+.workflow-rule-button {
+  text-align: left;
+  min-width: 95px;
+  padding: 5px 8px;
+}
+.workflow-dialog,
+.workflow-validation {
+  padding: 18px;
+}
+.workflow-dialog footer {
+  padding: 16px 0 0;
+}
+.workflow-dialog .pair {
+  padding: 10px 0;
+}
+.workflow-changes {
+  max-height: 50vh;
+  overflow: auto;
+}
+.workflow-import-steps {
+  padding: 12px 18px;
+  margin: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--line);
+}
+.workflow-import-steps li {
+  padding: 4px 8px;
+}
+.workflow-sheet-tabs {
+  margin: 0;
+  padding: 0 12px;
+}
+.workflow-layout {
+  padding: 0 0 12px;
+}
+.workflow-layout input[type="number"] {
+  max-width: 140px;
+}
+.workflow-import-summary {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 8px 0;
+}
+.workflow-upload {
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+}
+.workflow-upload.dragging {
+  border-color: var(--rust);
+}
+.workflow-import details {
+  margin: 12px 0;
+}
+.workflow-import details summary {
+  cursor: pointer;
+}
